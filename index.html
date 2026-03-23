@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr Junisa Training Website</title>
+
+<style>
+/* ================= GLOBAL STYLES ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1f1212;
+}
+
+header {
+    background: #b89126;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #575757;
+}
+
+section {
+    padding: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background: rgb(92, 94, 14);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(to right, #263a05, #626d03);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: rgb(230, 208, 10);
+    color: #f5f8eb;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ================= FORM ================= */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+form button {
+    background: #2f3a05;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    background: #333;
+    color: white;
+    height: 100vh;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+</style>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>Dr Junisa Training Website</h1>
+</header>
+
+
+<!-- NAVBAR -->
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+<a href="#dashboard">Dashboard</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<h1>Welcome to My Website</h1>
+<img src="picture.jpg" alt=""
+width="20%" height="10%">
+<p>This is a complete big website project</p>
+<button onclick="showMessage()">Click Me</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<h2>About Us</h2>
+<div class="grid">
+<div class="card">We are a tech company.
+    We are a forward-thinking digital company dedicated to delivering innovative solutions that help individuals and businesses thrive in the modern world. Our team is made up of passionate professionals who specialize in technology, design, and problem-solving. We believe in using creativity and technical expertise to turn ideas into reality.
+
+Our mission is to provide high-quality services that are both reliable and affordable. We focus on understanding our clients’ needs and delivering solutions that exceed expectations. Whether it is building a website, developing an application, or offering technical training, we are committed to excellence in everything we do.
+
+Over the years, we have built a strong reputation based on trust, quality, and customer satisfaction. We value long-term relationships with our clients and continuously strive to improve our services. Our goal is not just to serve you today, but to grow with you into the future.
+
+</div>
+<div class="card">We build websites and apps.
+    We offer a wide range of services designed to meet the needs of individuals, startups, and established businesses. Our core services include web design and development, where we create modern, responsive, and user-friendly websites tailored to your goals. We also specialize in mobile and web application development to help bring your ideas to life.
+
+In addition to development, we provide cybersecurity solutions to protect your digital assets and ensure your data remains safe. Our team also offers ICT training programs aimed at equipping students and professionals with the skills needed to succeed in today’s digital world. We believe that knowledge is power, and we are committed to sharing it.
+
+Furthermore, we offer consulting services to help businesses make informed technology decisions. From system design to implementation, we guide our clients every step of the way. Our goal is to deliver solutions that are efficient, scalable, and future-ready.
+
+</div>
+<div class="card">We provide training.
+    We are driven by a strong commitment to innovation and continuous improvement. In a rapidly changing digital world, we stay ahead by constantly learning new technologies and adapting to modern trends. This allows us to provide solutions that are not only effective today but also sustainable for the future.
+
+Our team values collaboration, integrity, and transparency in every project we undertake. We believe that the best results come from working closely with our clients, listening to their ideas, and transforming them into practical solutions. Every project we handle is treated with care, dedication, and attention to detail.
+
+We also take pride in empowering young minds and aspiring professionals through education and mentorship. By providing training and guidance, we aim to build a community of skilled individuals who can contribute positively to the technology industry. Our impact goes beyond services—we are building a future.
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Web Design</div>
+<div class="card">App Development</div>
+<div class="card">Cyber Security</div>
+<div class="card">Training</div>
+</div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+<div class="container">
+<h2>Blog Section</h2>
+<div class="grid">
+<div class="card">Blog Post 1
+    Our blog section is a hub of knowledge where we share valuable insights on technology, innovation, and digital trends. We regularly publish articles that cover topics such as web development, cybersecurity, programming, and emerging technologies. Our aim is to keep our readers informed and updated.
+
+We also provide practical tutorials and guides to help beginners and professionals improve their skills. Whether you are learning HTML, CSS, JavaScript, or advanced programming concepts, our blog is designed to make learning simple and accessible. We break down complex topics into easy-to-understand content.
+
+In addition, our blog serves as a platform for sharing ideas, experiences, and industry best practices. We encourage readers to explore, learn, and apply the knowledge they gain. By staying connected with our blog, you can continuously grow your understanding of the digital world.
+
+</div>
+<div class="card">Blog Post 2
+    Our blog is more than just a collection of articles—it is a learning platform designed to inspire creativity and curiosity. We explore real-world problems and provide practical solutions that readers can apply in their personal and professional projects. Each post is carefully crafted to deliver value and clarity.
+
+We also highlight success stories, case studies, and project experiences to give readers a deeper understanding of how technology works in real-life situations. These stories not only educate but also motivate individuals to start their own journey in the digital world.
+
+To keep our content fresh and engaging, we regularly update our blog with the latest trends, tools, and techniques. From beginner-friendly tips to advanced topics, we ensure there is something for everyone. Our goal is to create a space where learning never stops and innovation is encouraged.
+
+</div>
+<div class="card">Blog Post 3
+    We believe that knowledge should be accessible to everyone, which is why our blog is written in a simple and easy-to-understand style. No matter your level of experience, you can find content that helps you learn, grow, and stay inspired. Through consistent updates and valuable insights, our blog continues to serve as a trusted source of information for our readers.
+    
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<form onsubmit="return submitForm()">
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send</button>
+</form>
+</div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+<h2 style="text-align:center;">Admin Dashboard</h2>
+<div class="dashboard">
+<div class="sidebar">
+<ul>
+<li>Home</li>
+<li>Users</li>
+<li>Settings</li>
+</ul>
+</div>
+<div class="main">
+<h3>Dashboard Content</h3>
+<p>This is admin panel.</p>
+<button onclick="addData()">Add Data</button>
+<ul id="dataList"></ul>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function showMessage() {
+    alert("Welcome to the big website project!");
+}
+
+function submitForm() {
+    alert("Form submitted successfully!");
+    return false;
+}
+
+function addData() {
+    let list = document.getElementById("dataList");
+    let item = document.createElement("li");
+    item.textContent = "New Data " + (list.children.length + 1);
+    list.appendChild(item);
+}
+</script>
+
+</body>
+</html>
